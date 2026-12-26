@@ -1,0 +1,49 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 100%;
+  padding-top: 18px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 24px;
+  color: #b57edc; /* Lavender heading only */
+  font-size: clamp(2.5rem, 8vw, 4rem);
+  font-weight: 700;
+}
+
+button {
+  width: 100%;
+  min-height: 40px;
+  border: 1px solid #bdbdbd;
+  border-radius: 5px;
+  background-color: #888888;
+  color: #ffffff;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #777777;
+}
+
+#message {
+  margin-top: 22px;
+  color: #333333;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+#message:empty {
+  display: none;
+}
